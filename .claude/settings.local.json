@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python src/xml_to_json.py \"C:\\\\Users\\\\hp\\\\Downloads\\\\FDA_Leave.xml\" \"C:\\\\Users\\\\hp\\\\Downloads\\\\output.json\")"
+    ]
+  }
+}
