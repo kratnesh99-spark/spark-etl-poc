@@ -1,0 +1,4 @@
+pyspark==3.5.1
+py4j==0.10.9.7
+pandas>=2.0.0
+requests>=2.31.0

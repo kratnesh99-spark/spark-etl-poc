@@ -1,0 +1,30 @@
+[
+  {
+    "ID": "P101",
+    "PRODUCTNAME": "Laptop",
+    "CATEGORY": "Electronics",
+    "PRICE": "75000",
+    "STOCKQUANTITY": "50"
+  },
+  {
+    "ID": "P102",
+    "PRODUCTNAME": "Mouse",
+    "CATEGORY": "Accessories",
+    "PRICE": "500",
+    "STOCKQUANTITY": "200"
+  },
+  {
+    "ID": "P103",
+    "PRODUCTNAME": "Keyboard",
+    "CATEGORY": "Accessories",
+    "PRICE": "1500",
+    "STOCKQUANTITY": "120"
+  },
+  {
+    "ID": "P104",
+    "PRODUCTNAME": "Monitor",
+    "CATEGORY": "Electronics",
+    "PRICE": "12000",
+    "STOCKQUANTITY": "75"
+  }
+]

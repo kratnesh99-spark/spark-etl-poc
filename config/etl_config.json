@@ -1,0 +1,18 @@
+{
+  "db": {
+    "url": "jdbc:oracle:thin:@//localhost:1521/xe",
+    "user": "system",
+    "password": "manager",
+    "driver": "oracle.jdbc.driver.OracleDriver"
+  },
+  "mappings": [
+    {
+      "xml_file": "C:/Users/hp/spark-etl-poc/data/products.xml",
+      "table": "PRODUCTS"
+    },
+    {
+      "xml_file": "C:/Users/hp/spark-etl-poc/data/employees.xml",
+      "table": "EMPLOYEES"
+    }
+  ]
+}

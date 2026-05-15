@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Products>
+    <Product id="P101">
+        <ProductName>Laptop</ProductName>
+        <Category>Electronics</Category>
+        <Price>75000</Price>
+        <StockQuantity>50</StockQuantity>
+    </Product>
+
+    <Product id="P102">
+        <ProductName>Mouse</ProductName>
+        <Category>Accessories</Category>
+        <Price>500</Price>
+        <StockQuantity>200</StockQuantity>
+    </Product>
+
+    <Product id="P103">
+        <ProductName>Keyboard</ProductName>
+        <Category>Accessories</Category>
+        <Price>1500</Price>
+        <StockQuantity>120</StockQuantity>
+    </Product>
+
+    <Product id="P104">
+        <ProductName>Monitor</ProductName>
+        <Category>Electronics</Category>
+        <Price>12000</Price>
+        <StockQuantity>75</StockQuantity>
+    </Product>
+</Products>
